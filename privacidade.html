@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Política de Privacidade — Projeto EFFRAIM</title>
+	<link rel="icon" type="image/png" href="assets/icone32.png">
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+	<header class="topo">
+		<div class="topo-inner">
+			<a class="marca" href="index.html">
+				<img src="assets/icone128.png" alt="Logo EFFRAIM">
+				<div>
+					<div class="marca-titulo">Projeto EFFRAIM</div>
+					<div class="marca-sub">Ferramentas de produtividade judicial</div>
+				</div>
+			</a>
+			<nav class="nav" aria-label="Navegação principal">
+				<a href="index.html">Início</a>
+				<a href="privacidade.html" class="ativo">Política de Privacidade</a>
+				<a href="termos.html">Termos de Serviço</a>
+			</nav>
+		</div>
+	</header>
+
+	<main class="container">
+		<article class="documento">
+			<h1>Política de Privacidade</h1>
+			<p class="meta-atualizacao">Última atualização: 22 de dezembro de 2026</p>
+
+			<p>
+				Esta Política de Privacidade descreve como o <strong>Projeto EFFRAIM</strong> trata
+				informações ao oferecer suas ferramentas auxiliares de produtividade judicial,
+				incluindo a extensão para Google Chrome <strong>EFFRAIM-X</strong> e futuras
+				aplicações do ecossistema (como o aplicativo móvel <strong>EFFRAIM-M</strong>).
+			</p>
+
+			<div class="destaque">
+				<strong>Resumo direto:</strong> o Projeto EFFRAIM <strong>não vende dados</strong>,
+				<strong>não exibe anúncios</strong>, <strong>não coleta dados pessoais</strong> no
+				arquivo de configurações na nuvem e <strong>não acessa seus arquivos pessoais</strong>
+				no Google Drive.
+			</div>
+
+			<h2>1. Escopo</h2>
+			<p>
+				Esta política se aplica de forma unificada a todas as extensões, páginas auxiliares e
+				aplicativos oficiais distribuídos sob o nome <strong>Projeto EFFRAIM</strong>.
+			</p>
+
+			<h2>2. Quais dados são armazenados</h2>
+			<p>
+				Quando o usuário opta por conectar sua conta Google, o EFFRAIM salva apenas
+				informações estritamente necessárias ao funcionamento das preferências e atalhos:
+			</p>
+			<ul>
+				<li>preferências de interface e ativação de recursos da extensão;</li>
+				<li>favoritos, pastas, cores e organização visual escolhidos pelo usuário no painel;</li>
+				<li>textos padrão cadastrados manualmente pelo usuário;</li>
+				<li>listas técnicas de apoio ao trabalho do próprio usuário (como localizadores do órgão).</li>
+			</ul>
+
+			<h2>3. Dados que o EFFRAIM NÃO coleta nem armazena na nuvem</h2>
+			<p>O EFFRAIM <strong>não</strong> coleta, não transmite e não armazena na nuvem:</p>
+			<ul>
+				<li>e-mail pessoal ou dados de perfil dentro do arquivo de configurações salvo no Drive;</li>
+				<li>senhas, credenciais de acesso ou tokens de sistemas judiciais;</li>
+				<li>conteúdo de processos, documentos judiciais ou dados pessoais de partes e advogados;</li>
+				<li>arquivos, pastas ou documentos do <em>Meu Drive</em> do usuário;</li>
+				<li>histórico de navegação fora dos sistemas explicitamente suportados.</li>
+			</ul>
+
+			<h2>4. Uso da API do Google Drive e Política de Uso Limitado (Google Limited Use)</h2>
+			<p>
+				O EFFRAIM solicita exclusivamente o escopo não sensível
+				<code>https://www.googleapis.com/auth/drive.appdata</code> da Google Drive API.
+				Esse escopo permite ler e gravar apenas arquivos ocultos criados pelo próprio EFFRAIM
+				na pasta privada de dados de aplicativo (<code>appDataFolder</code>) da conta Google
+				do próprio usuário. O aplicativo fica tecnicamente impedido de visualizar, listar,
+				ler ou alterar quaisquer outros arquivos ou pastas do Google Drive do usuário.
+			</p>
+			<p>
+				O uso e a transferência de informações recebidas das APIs do Google pelo Projeto
+				EFFRAIM obedecem integralmente à
+				<a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer">
+					Política de Dados do Usuário dos Serviços de API do Google
+				</a>
+				(<em>Google API Services User Data Policy</em>), incluindo os requisitos de
+				<strong>Uso Limitado</strong> (<em>Limited Use</em>):
+			</p>
+			<ul>
+				<li>os dados são utilizados exclusivamente para fornecer e manter as funcionalidades voltadas ao próprio usuário;</li>
+				<li>os dados nunca são vendidos nem transferidos a terceiros para fins comerciais, publicitários ou de rastreamento;</li>
+				<li>os dados nunca são utilizados para exibir anúncios ou treinar modelos de inteligência artificial;</li>
+				<li>não há leitura humana desses arquivos pela equipe do Projeto EFFRAIM.</li>
+			</ul>
+
+			<h2>5. Armazenamento local e operação nos sistemas judiciais</h2>
+			<p>
+				Para carregamento rápido da interface, uma cópia em cache das configurações é mantida
+				localmente no navegador do usuário (<code>chrome.storage.local</code> e
+				<code>sessionStorage</code>). Todas as interações com os sistemas judiciais suportados
+				(como eproc, SISBAJUD, RENAJUD e painéis de estatísticas) acontecem localmente na
+				sessão já autenticada do próprio usuário, sem servidores intermediários do Projeto
+				EFFRAIM.
+			</p>
+
+			<h2>6. Controle, exclusão de dados e revogação de acesso</h2>
+			<p>O usuário mantém controle total sobre seus dados a qualquer momento:</p>
+			<ul>
+				<li>
+					<strong>Desconectar no EFFRAIM:</strong> abra a página de <em>Preferências</em> da
+					extensão e clique em <strong>Desconectar</strong> para limpar o cache local e
+					interromper a sincronização.
+				</li>
+				<li>
+					<strong>Excluir dados ocultos no Google Drive:</strong> acesse o Google Drive &rarr;
+					<em>Configurações</em> &rarr; <em>Gerenciar aplicativos</em>, localize
+					<strong>EFFRAIM</strong> e escolha excluir os dados ocultos do aplicativo.
+				</li>
+				<li>
+					<strong>Revogar permissão Google:</strong> acesse as configurações de segurança da
+					sua Conta Google (<em>Aplicativos e serviços de terceiros</em>) e remova o acesso
+					do <strong>EFFRAIM</strong>.
+				</li>
+			</ul>
+
+			<h2>7. Alterações nesta política</h2>
+			<p>
+				Esta Política de Privacidade pode ser atualizada para refletir melhorias ou novos
+				recursos do Projeto EFFRAIM. A data de revisão no topo desta página indicará sempre
+				a versão mais recente vigente.
+			</p>
+
+			<h2>8. Contato</h2>
+			<p>
+				Em caso de dúvidas sobre esta Política de Privacidade ou sobre o tratamento de dados
+				no Projeto EFFRAIM, entre em contato pelo e-mail:
+				<a href="mailto:effraim.projeto@gmail.com"><strong>effraim.projeto@gmail.com</strong></a>.
+			</p>
+		</article>
+	</main>
+
+	<footer class="rodape">
+		Projeto EFFRAIM &bull;
+		<a href="index.html">Início</a> &bull;
+		<a href="termos.html">Termos de Serviço</a> &bull;
+		<a href="mailto:effraim.projeto@gmail.com">effraim.projeto@gmail.com</a>
+	</footer>
+</body>
+</html>
